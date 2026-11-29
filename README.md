@@ -4,16 +4,22 @@
 
 ![PHP 8+](https://img.shields.io/badge/PHP_8%2B-1e293b?style=flat-square) ![SQLite (PDO)](https://img.shields.io/badge/SQLite_(PDO)-1e293b?style=flat-square) ![Session Vote Guard](https://img.shields.io/badge/Session_Vote_Guard-1e293b?style=flat-square) ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-1e293b?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
-![QuickPoll Official Banner](assets/banner.svg)
+![QuickPoll Official Banner](docs/banner.svg)
 
 ## 📌 Executive Overview
 Interactive PHP 8+ and SQLite polling application with session-guarded duplicate vote prevention, live percentage breakdown bars, and instant poll topic creation.
+
+### Key Features
+- Dynamic survey and poll creation with configurable answer options
+- Real-time SQLite PDO vote tallies with percentage distribution charts
+- Clean single-page submission and instant vote counter updates
+- Automated smoke test verification (`tests/smoke.php`)
 
 ---
 
 ## 🏛️ System Architecture
 
-![QuickPoll Architecture Diagram](assets/diagram.svg)
+![QuickPoll Architecture Diagram](docs/diagram.svg)
 
 ---
 
@@ -21,7 +27,7 @@ Interactive PHP 8+ and SQLite polling application with session-guarded duplicate
 
 Below is a genuine live capture rendered from the running local application:
 
-![QuickPoll Live Interface](assets/screenshot.png)
+![QuickPoll Live Interface](docs/preview.png)
 
 ---
 
